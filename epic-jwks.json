@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS384",
+      "kid": "medoc-epic-key-1",
+      "n": "4sAcFoA4SGV1IRijuY1IwfK3j6ZmsiTglJLQQlp8nW4_66LxlsySaRFnEaA9QKLxHIRFv4_oCFE4WrHgAce6ZqXYdpk4ioGNgtdXHOT3yMsTYtePomCR_N7M911PywoVIFfh7IeaF_eXvgv-RVZoxwctY3TgbLyJEYfeEZaK64zAdphib4p7moM_M0fpicZbTbk2hwKwA4obOSszg236_cb5zVmOpyYQlF8kAoDcyD58K2n3EWxLsrZHGeUNK66Dm9rw6tf26la4hiR0oSaF_Zan0x-V4hsbaZIKuDewsLEQlVVBhv8M9ZvZihasjB2zqTsf-xlJE5a1rHyVGlFguQ",
+      "e": "AQAB"
+    }
+  ]
+}
